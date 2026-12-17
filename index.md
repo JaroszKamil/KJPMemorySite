@@ -35,3 +35,43 @@ Aplikacja nie wymaga podawania danych osobowych także podczas korzystania z nie
 ## Zmiany polityki
 
 Polityka może być aktualizowana wraz ze zmianami funkcji aplikacji. Aktualna wersja będzie dostępna na tej stronie.
+
+
+
+# KJPMemory Privacy Policy
+
+Last updated: December 18, 2026.
+
+## Developer and contact
+
+KJPMemory is developed by Kamil Jarosz.
+
+For privacy-related questions, please contact: **[YOUR EMAIL ADDRESS]**.
+
+## App data
+
+KJPMemory works offline and does not require an account.
+
+The app stores game results, progress statistics and preferences, such as language, volume and music selection, locally on your device. This information is used to operate the game and display your progress.
+
+The developer does not receive this information. The app does not send it to the developer’s servers or share it with advertisers. It does not contain advertising or use analytics tools to track users.
+
+## Data storage and deletion
+
+Game data remains in the app’s storage on your device until it is deleted. You can delete it by clearing the app’s data in Android settings.
+
+Android may back up app data according to your device and Google account settings. The developer cannot access these backups.
+
+## Contact and voluntary support
+
+If you contact the developer by email, the information you provide will be used to handle your message and respond to your inquiry.
+
+If you voluntarily support the developer by bank transfer, the developer may receive the sender’s details, bank account number, payment amount and payment reference from the bank. This information is used to process and account for the payment and is retained for the period required by applicable law. It is not linked to gameplay statistics.
+
+## Children
+
+The app does not require users, including children, to provide personal information. Local game results and preferences are handled in the same way for all users.
+
+## Policy changes
+
+This policy may be updated when the app’s features change. The current version will remain available on this page.
